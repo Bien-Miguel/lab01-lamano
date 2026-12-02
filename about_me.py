@@ -1,0 +1,12 @@
+name = input("What is your name? ")
+age = input("What is your age? ")
+language = input("What is your favorite programming language? ")
+
+print()
+print("=" * 30)
+print(f" PROFILE CARD")
+print("=" * 30)
+print(f" Name: {name}")
+print(f" Age:  {age}")
+print(f" Favorite Language: {language}")
+print("=" * 30)
